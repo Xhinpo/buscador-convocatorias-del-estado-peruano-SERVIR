@@ -97,6 +97,8 @@ Si la descarga se interrumpe, el avance queda guardado en `data/servir_completo.
 
 ## Problemas frecuentes
 
+**`streamlit` no se reconoce como un comando.** Ocurre cuando la carpeta de scripts de Python no está en el PATH de Windows. Usa `python -m streamlit run app.py`, que hace lo mismo sin depender del PATH. Si aparece "No module named streamlit", instala con `python -m pip install -r requirements.txt` para que las dependencias queden en la misma versión de Python que usas para ejecutar.
+
 **La app dice que no encuentra el archivo de datos.** Falta ejecutar `python scraper.py` antes de abrir la app.
 
 **Veo menos ofertas que en el portal.** Revisa los filtros de la barra lateral. Por defecto se ocultan las convocatorias vencidas; se puede desactivar con la casilla "Ocultar convocatorias vencidas".
